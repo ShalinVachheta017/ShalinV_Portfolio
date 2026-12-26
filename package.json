@@ -1,8 +1,8 @@
 {
-  "name": "beyond-the-model-portfolio",
+  "name": "shalin-vachheta-portfolio",
   "private": true,
   "version": "1.0.0",
-  "description": "Static portfolio with evidence-linked architecture case studies",
+  "description": "Chat-style portfolio, static page in English and German",
   "scripts": {
     "test": "playwright test",
     "test:static": "node scripts/check-site.mjs"
